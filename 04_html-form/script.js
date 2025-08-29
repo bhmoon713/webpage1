@@ -2,7 +2,7 @@
 // -----------------
 
 var ros = new ROSLIB.Ros({
-    url: 'wss://i-043b809ad327e0600.robotigniteacademy.com/44e82885-4c8b-424d-989b-1349db998e57/rosbridge/'
+    url: 'wss://i-089b3bc82d42eadec.robotigniteacademy.com/2bc9f40d-ac0c-40e5-b905-ac436edcb6d2/rosbridge/'
 });
 ros.on('connection', function () {
     console.log('Connected to websocket server.');
@@ -43,7 +43,7 @@ const sendTopicMsg = (topic, x, z) => {
     var topic = new ROSLIB.Topic({
         ros: ros,
         name: topic,
-        messageType: 'geometry_msgs/msg/Twist'
+        messageType: 'geometry_msgs/Twist'
     })
     var msg = new ROSLIB.Message({
         linear: { x, y: 0, z: 0 },

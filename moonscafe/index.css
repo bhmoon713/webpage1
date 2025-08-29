@@ -1,0 +1,109 @@
+/* html, body */
+html, body {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* container */
+#container {
+    background-color: #ddd;
+    height: 100vh;
+}
+
+/* header */
+#container #header {
+    height: 100px;
+    padding: 20px;
+    box-sizing: border-box;
+}
+#container #header h1 {
+    text-align: center;
+}
+
+/* Contents */
+#container .content {
+    float: left;
+    padding: 20px;
+    box-sizing: border-box;
+    height: calc(100vh - 200px);
+}
+#container #content {
+    width: calc(100% - 750px);
+    box-sizing: border-box;
+    background-color: #555;
+    background-image: url('./OIP.jpg'); 
+    background-size: contain; 
+    background-repeat: no-repeat; 
+    background-position: left;
+}
+#container #content form div.div-input {
+}
+#container #content form div.div-input label {
+    color: white;
+    font-size: 18px;
+}
+#container #content form div.div-input input {
+    height: 32px;
+    width: 100%;
+    font-size: 20px;
+}
+#container #content form div.div-input button {
+    height: 32px;
+    width: 200px;
+}
+#container #content form div.div-input button {
+    margin-top: 10px;
+}
+#container #content form div.div-input button#btn_set {
+    background-color: darkgreen;
+    color: white;
+    font-size: 18px;
+}
+#container #content form div.div-input button#btn_stop {
+    background-color: darkred;
+    color: white;
+    font-size: 18px;
+}
+
+/* Sidebar */
+#container #sidebar {
+    width: 400px;
+    background-color: #333;
+    background-image: url('./mooncafe.jpg'); 
+    background-size: contain; 
+    background-repeat: no-repeat; 
+    background-position: left;
+}
+#container #sidebar h3 {
+    color: white;
+}
+
+#container #sidebar p {
+    color: white;
+}
+
+
+/* Sidebar2 */
+#container #sidebar2 {
+    width: 350px;
+    background-color: #333;
+    background-image: url('./CUP.png'); 
+    background-size: contain; 
+    background-repeat: no-repeat; 
+    background-position: left;
+}
+#container #sidebar2 h3 {
+    color: white;
+}
+#container #sidebar2 ul {
+}
+#container #sidebar2 ul li {
+    color: white;
+    margin-top: 20px;
+}
+
+/* Footer */
+#container #footer {
+    clear: both;
+    height: 100px;
+}
